@@ -44,6 +44,7 @@ The idea is simple: pop the balloon with the right answer and watch confetti fly
 - Push the project to GitHub.
 - Go to **Settings → Pages → Source → main branch → /root**.
 - GitHub will give you a link where anyone can play the game online.
+- or simply use this url :- https://mohdabdulrah.github.io/LCM/
 
 ---
 
